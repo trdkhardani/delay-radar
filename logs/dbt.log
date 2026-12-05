@@ -1,0 +1,18 @@
+[0m14:17:28.974739 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70c2fcd69e80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70c2f9c71d90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70c2f9c73560>]}
+
+
+============================== 14:17:28.977782 | 1ef9a434-b5bb-441c-a7a4-601ddd9a458b ==============================
+[0m14:17:28.977782 [info ] [MainThread]: Running with dbt=1.12.8
+[0m14:17:28.978193 [debug] [MainThread]: running dbt with arguments {'use_experimental_parser': 'False', 'printer_width': '80', 'partial_parse': 'True', 'fail_fast': 'False', 'debug': 'False', 'version_check': 'True', 'log_format': 'default', 'maximum_seed_size_mib': '1', 'warn_error': 'None', 'log_cache_events': 'False', 'profiles_dir': '/home/tridiktyahp/.dbt', 'log_path': 'logs', 'static_parser': 'True', 'indirect_selection': 'eager', 'target_path': 'None', 'write_json': 'True', 'use_colors': 'True', 'hints_enabled': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'no_print': 'None', 'introspect': 'True', 'quiet': 'False', 'send_anonymous_usage_stats': 'True', 'cache_selected_only': 'False', 'empty': 'None', 'invocation_command': 'dbt debug'}
+[0m14:17:28.987026 [info ] [MainThread]: dbt version: 1.12.8
+[0m14:17:28.987525 [info ] [MainThread]: python version: 3.12.16
+[0m14:17:28.987763 [info ] [MainThread]: python path: /home/tridiktyahp/dbt-project/delay-radar/.venv/bin/python
+[0m14:17:28.987984 [info ] [MainThread]: os info: Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43
+[0m14:17:28.996756 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Parsing Error
+  Env var required but not provided: 'DBT_SCHEMA'
+[0m14:17:28.997889 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.22709076, "process_in_blocks": "616", "process_kernel_time": 0.439291, "process_mem_max_rss": "119552", "process_out_blocks": "24", "process_user_time": 1.172787}
+[0m14:17:28.998448 [debug] [MainThread]: Command `dbt debug` failed at 14:17:28.998342 after 0.23 seconds
+[0m14:17:28.998789 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70c2f9c71d60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70c2f9ad3170>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70c2f9b2eab0>]}
+[0m14:17:28.999138 [debug] [MainThread]: Flushing usage events
+[0m14:17:30.161687 [debug] [MainThread]: An error was encountered while trying to flush usage events

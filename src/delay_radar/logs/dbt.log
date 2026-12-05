@@ -1,0 +1,32 @@
+[0m14:24:02.868358 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70ca39600e00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70ca39601be0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70ca39c83dd0>]}
+
+
+============================== 14:24:02.871443 | 33cdd7b5-d228-4ac7-aab4-aa81faa3f74c ==============================
+[0m14:24:02.871443 [info ] [MainThread]: Running with dbt=1.12.8
+[0m14:24:02.871814 [debug] [MainThread]: running dbt with arguments {'log_format': 'default', 'profiles_dir': '/home/tridiktyahp/.dbt', 'version_check': 'True', 'empty': 'False', 'hints_enabled': 'True', 'invocation_command': 'dbt build', 'fail_fast': 'False', 'indirect_selection': 'eager', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'maximum_seed_size_mib': '1', 'write_json': 'True', 'log_cache_events': 'False', 'use_colors': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'log_path': 'logs', 'partial_parse': 'True', 'quiet': 'False', 'target_path': 'None', 'debug': 'False', 'static_parser': 'True', 'no_print': 'None', 'introspect': 'True', 'printer_width': '80', 'use_experimental_parser': 'False'}
+[0m14:24:02.872150 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /home/tridiktyahp/dbt-project/delay-radar/src/delay_radar/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m14:24:02.872713 [debug] [MainThread]: Resource report: {"command_name": "build", "command_success": false, "command_wall_clock_time": 0.08217553, "process_in_blocks": "0", "process_kernel_time": 0.220412, "process_mem_max_rss": "119612", "process_out_blocks": "8", "process_user_time": 1.070003}
+[0m14:24:02.873060 [debug] [MainThread]: Command `dbt build` failed at 14:24:02.872985 after 0.08 seconds
+[0m14:24:02.873318 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70ca3844b950>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70ca38c52630>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70ca39601be0>]}
+[0m14:24:02.873550 [debug] [MainThread]: Flushing usage events
+[0m14:24:04.118903 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:26:01.947335 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x74537c6f09e0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x74537c69e420>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x74537ed0fcb0>]}
+
+
+============================== 14:26:01.950067 | e279f4aa-e043-4dc4-b8c1-b78d78e18c2f ==============================
+[0m14:26:01.950067 [info ] [MainThread]: Running with dbt=1.12.8
+[0m14:26:01.950449 [debug] [MainThread]: running dbt with arguments {'cache_selected_only': 'False', 'log_path': 'logs', 'write_json': 'True', 'fail_fast': 'False', 'empty': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'static_parser': 'True', 'debug': 'False', 'indirect_selection': 'eager', 'printer_width': '80', 'version_check': 'True', 'target_path': 'None', 'log_format': 'default', 'warn_error': 'None', 'invocation_command': 'dbt build', 'partial_parse': 'True', 'maximum_seed_size_mib': '1', 'profiles_dir': '/home/tridiktyahp/.dbt', 'use_colors': 'True', 'log_cache_events': 'False', 'introspect': 'True', 'no_print': 'None', 'quiet': 'False', 'use_experimental_parser': 'False', 'hints_enabled': 'True'}
+[0m14:26:01.950821 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /home/tridiktyahp/dbt-project/delay-radar/src/delay_radar/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m14:26:01.951347 [debug] [MainThread]: Resource report: {"command_name": "build", "command_success": false, "command_wall_clock_time": 0.08306891, "process_in_blocks": "0", "process_kernel_time": 0.156067, "process_mem_max_rss": "119444", "process_out_blocks": "16", "process_user_time": 1.204521}
+[0m14:26:01.951672 [debug] [MainThread]: Command `dbt build` failed at 14:26:01.951599 after 0.08 seconds
+[0m14:26:01.951896 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x74537ceea0f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x74537bb22120>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x74537bae5c10>]}
+[0m14:26:01.952121 [debug] [MainThread]: Flushing usage events
+[0m14:26:03.338329 [debug] [MainThread]: An error was encountered while trying to flush usage events
