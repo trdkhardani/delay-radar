@@ -1,0 +1,11 @@
+delay_radar_transformation:
+  target: dev
+  outputs:
+    dev:
+      type: clickhouse
+      schema: "{{ env_var('DBT_SCHEMA') }}" # optional
+      # optional
+      host: "{{ env_var('DBT_HOST') }}" # Defaults to localhost
+      port: "{{ env_var('DBT_PORT') | int }}" # Defaults to 8123
+      user: "{{ env_var('DBT_USER') }}" # Defaults to default
+      password: "{{ env_var('DBT_PASSWORD') }}" # Defaults to empty

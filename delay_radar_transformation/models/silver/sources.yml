@@ -1,0 +1,7 @@
+sources:
+  - name: delay_radar_raw
+    database: delay_radar_raw
+    tables:
+      - name: airlines
+      - name: airports
+      - name: flights
